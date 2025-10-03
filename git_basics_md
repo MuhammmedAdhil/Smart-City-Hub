@@ -1,0 +1,14 @@
+## git basics
+
+### git init
+git init is used for initialize a new repository
+
+### git add
+git add is used to add all files to the git hub 
+
+### git commit
+git commit used say that what have been changed in the pushed repository
+
+### git push
+git pust is used for making the changes in local repository.
+
